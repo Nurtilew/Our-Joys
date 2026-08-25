@@ -1,0 +1,6 @@
+{
+  "name": "Joys",
+  "description": "Next-Gen AI Super-App & Predictive Search Ecosystem with Custom Voice Assistant, Live Sandbox & Smart Widgets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
